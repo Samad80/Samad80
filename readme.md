@@ -27,7 +27,7 @@ I am an AI Engineer focused on building production-grade intelligent systems —
 My work sits at the intersection of **applied research and production engineering**: I care about systems that are not just accurate, but interpretable, deployable, and reliable.
 
 Currently building at **LA Consulting Corp.** — shipping Agentic AI systems and Computer Vision solutions.  
-Flagship research project (Explainable Lung Tumor Segmentation) selected for incubation at **Sindh Enterprise Incubation Centre (SEIC)**.
+Flagship research project (Explainable Lung Tumor Segmentation) 
 
 ```python
 focus = [
