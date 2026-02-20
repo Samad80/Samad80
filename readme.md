@@ -90,8 +90,6 @@ focus = [
 
 End-to-end CNN pipeline for lung tumor segmentation with LIME and SHAP-based explainability. Achieved **95% accuracy** and **34% improvement in interpretability fidelity**.
 
-Selected for incubation at **Sindh Enterprise Incubation Centre (SEIC)**.
-
 `PyTorch` `SHAP` `LIME` `OpenCV` `Medical Imaging`
 
 </td>
